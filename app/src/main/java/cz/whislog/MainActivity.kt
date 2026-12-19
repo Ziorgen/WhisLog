@@ -2589,6 +2589,16 @@ fun TastingCard(
                 horizontalArrangement = Arrangement.spacedBy(12.dp),
                 verticalAlignment = Alignment.CenterVertically
             ) {
+                val illustration = remember(entry.profileJson) {
+                    illustrationFromProfile(parseProfile(entry.profileJson))
+                }
+                if (illustration != null) {
+                    BottleIllustrationImage(
+                        illustration = illustration,
+                        english = english,
+                        modifier = Modifier.size(width = 38.dp, height = 60.dp)
+                    )
+                }
                 Column(
                     modifier = Modifier.weight(1f),
                     verticalArrangement = Arrangement.spacedBy(3.dp)
@@ -4328,6 +4338,12 @@ fun TastingEditor(
                     english,
                     singleLine = false
                 ) { choose("tasting.notes", it) }
+                ProfileSection(tr(english, "Ilustrace lahve", "Bottle illustration"), english)
+                BottleIllustrationEditor(
+                    illustration = illustrationFromProfile(profile),
+                    english = english,
+                    onChange = { profile = profileWithIllustration(profile, it) }
+                )
             }
                     }
                 }

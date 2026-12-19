@@ -1,5 +1,11 @@
 # Historie změn
 
+## 0.20-test2
+
+- volitelná ilustrace lahve na úvodní obrazovce,
+- výběr tvaru a barvy lahve a tvaru a barvy etikety s náhledem,
+- ilustrace se ukládá s ochutnávkou nezávisle na fotografii.
+
 ## 0.20 - testovací sestavení
 
 ### Přidáno

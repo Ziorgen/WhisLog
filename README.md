@@ -14,6 +14,7 @@ sklenku Glencairn s pergamenem a starým opeřeným perem.
 - poznámky ke všem částem degustace
 - závěrečné volné poznámky na konci záznamu
 - lokální fotografování etikety a offline rozpoznání textu s návrhy údajů o lahvi
+- volitelná ilustrace lahve v seznamu ochutnávek s nastavitelným tvarem a barvou lahve i etikety; nezávislá na fotografii
 - přibalený offline katalog metadat lahví Uisge Beatha pro našeptávání při psaní názvu lahve a vyhledání kandidátů podle OCR textu etikety; správu aktualizací a informace o zdrojích najdeš v Nastavení (CC BY 4.0; zatím bez obrazových referencí)
 - volitelné skenování nebo ruční zadání čárového kódu EAN/UPC a online dohledání názvu, značky a objemu přes Open Food Facts (ODbL); údaje se doplní až po potvrzení a pouze do prázdných polí, fotografie se neodesílá
 - vícenásobný výběr obilí a vlivu sudu, včetně odhadovaných surovin a sudů
@@ -59,6 +60,7 @@ Tento režim je v současné verzi testovacím prototypem.
 
 Podrobnosti najdete v [TESTING.md](TESTING.md). Souhrn pro okamžité použití:
 
+- stáhněte [testovací APK v0.20-test2](https://github.com/Ziorgen/WhisLog/releases/tag/v0.20-test2) v sekci Assets,
 - vyzkoušejte pouze APK určené pro tuto verzi,
 - povolte instalaci z neznámých zdrojů pouze pro aplikaci, kterou používáte,
 - při aktualizaci vytvořte zálohu přes **Nastavení → Vytvořit zálohu**,
