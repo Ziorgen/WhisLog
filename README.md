@@ -82,4 +82,5 @@ Další dokumenty:
 
 - [CHANGELOG.md](CHANGELOG.md) – historie verzí,
 - [TESTING.md](TESTING.md) – testovací a instalační pokyny,
-- [PRIVACY.md](PRIVACY.md) – informace o soukromí a ukládání dat.
+- [PRIVACY.md](PRIVACY.md) – informace o soukromí a ukládání dat,
+- [PLAY_RELEASE.md](PLAY_RELEASE.md) – postup a příprava publikace v Google Play.
