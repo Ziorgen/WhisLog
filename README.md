@@ -60,7 +60,7 @@ Tento režim je v současné verzi testovacím prototypem.
 
 Podrobnosti najdete v [TESTING.md](TESTING.md). Souhrn pro okamžité použití:
 
-- stáhněte [testovací APK v0.20-test2](https://github.com/Ziorgen/WhisLog/releases/tag/v0.20-test2) v sekci Assets,
+- stáhněte [testovací APK v0.21](https://github.com/Ziorgen/WhisLog/releases/tag/v0.21) v sekci Assets,
 - vyzkoušejte pouze APK určené pro tuto verzi,
 - povolte instalaci z neznámých zdrojů pouze pro aplikaci, kterou používáte,
 - při aktualizaci vytvořte zálohu přes **Nastavení → Vytvořit zálohu**,

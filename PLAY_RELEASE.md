@@ -2,7 +2,7 @@
 
 ## Aktuální stav
 
-- Projekt je verzovaný jako `0.20` / `versionCode 20`.
+- Projekt je verzovaný jako `0.21` / `versionCode 21`.
 - Testovací Release obsahuje APK pro distribuci testerům.
 - Soubor `app-release.aab` je připravený jako sestavení pro Google Play.
 - Aktuální AAB není vhodné označit jako finální produkční vydání, pokud nebyl

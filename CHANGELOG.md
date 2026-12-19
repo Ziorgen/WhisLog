@@ -1,5 +1,9 @@
 # Historie změn
 
+## 0.21 - testovací sestavení
+
+- nové označení a číslo verze pro vydání s ilustracemi lahví.
+
 ## 0.20-test2
 
 - volitelná ilustrace lahve na úvodní obrazovce,
