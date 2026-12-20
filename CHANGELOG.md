@@ -1,5 +1,9 @@
 # Historie změn
 
+## 0.22 - testovací sestavení
+
+- předvyplněná a upravitelná označení A, B a C v režimu VS.
+
 ## 0.21 - testovací sestavení
 
 - nové označení a číslo verze pro vydání s ilustracemi lahví.

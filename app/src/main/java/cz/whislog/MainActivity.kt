@@ -3161,8 +3161,8 @@ private fun TastingComparisonDialog(
     var entries by remember {
         mutableStateOf(
             listOf(
-                TastingEntry(name = "", tastingDate = System.currentTimeMillis()),
-                TastingEntry(name = "", tastingDate = System.currentTimeMillis())
+                TastingEntry(name = "A", tastingDate = System.currentTimeMillis()),
+                TastingEntry(name = "B", tastingDate = System.currentTimeMillis())
             )
         )
     }
@@ -3255,7 +3255,7 @@ private fun TastingComparisonDialog(
                             TextButton(
                                 onClick = {
                                     entries = entries + TastingEntry(
-                                        name = "",
+                                        name = "C",
                                         tastingDate = System.currentTimeMillis()
                                     )
                                 },
